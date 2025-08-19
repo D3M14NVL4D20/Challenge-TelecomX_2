@@ -112,8 +112,8 @@ Clona el repositorio:
 
 ```bash
 
-git clone https://github.com/angelesGladin/TelecomX-Churn.git
-cd TelecomX-Churn
+git clone https://github.com/D3M14NVL4D20/Challenge-TelecomX_2
+cd Challenge-TelecomX_2
 ```
 Crea un entorno virtual (opcional pero recomendado):
 
@@ -172,10 +172,6 @@ notebooks/: Todos los pasos de análisis, modelado y evaluación
 ✔️ Finalizado | 📅 Agosto 2025
 
 ---
-
-## :bow: Autora
-
-[<img src="https://avatars.githubusercontent.com/u/160809137?s=400&u=53819c9e0bceb756b1c959b51623021829b0f8ae&v=4" width=115><br><sub>Angeles Morales</sub>](https://github.com/angelesGladin) 
 
 Proyecto desarrollado para TelecomX - Alura Latam - OracleONE G8
 
